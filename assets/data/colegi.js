@@ -569,7 +569,7 @@
                        },
                        {
                            "titlu":  "Majorat Albu Marius",
-                           "url":  "https://photos.app.goo.gl/kDqwA1fM9tf6fjbp6"
+                           "url":  "https://photos.google.com/share/AF1QipNdRtkI9fRsCHm9u4fl1Ak0jdgbl7Z4cXXrFkXoCItwJa6OHBtNU-WSMFSDVsDb8g?key=eGh4UzRTa25IUXpEOE5PbHJHdXctXzM5S0pNOFpR"
                        },
                        {
                            "titlu":  "Iarna pe ulita",
